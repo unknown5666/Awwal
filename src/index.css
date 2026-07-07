@@ -1190,12 +1190,21 @@ html[dir="rtl"] .pricing-grid {
   .pricing-grid {
     grid-template-columns: 1fr;
   }
-  .nav-links {
-    display: none;
-  }
 }
 
 @media (max-width: 640px) {
+  .navbar {
+    padding: 14px 4vw;
+  }
+  .navbar-left {
+    gap: 16px;
+  }
+  .nav-links {
+    gap: 12px;
+  }
+  .logo {
+    font-size: 18px;
+  }
   .hero {
     height: 78vh;
   }
