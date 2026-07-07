@@ -36,12 +36,16 @@ const TIERS = [
   },
 ]
 
-export default function PricingTiers() {
+export default function PricingTiers({ compact = false, onViewAll }) {
   return (
-    <div className="pricing-page">
+    <div className={compact ? 'pricing-section' : 'pricing-page'}>
       <div className="pricing-eyebrow">Membership</div>
-      <h1>Plans for every kind of viewer</h1>
-      <p>Cancel anytime. No hidden fees. Prices shown in USD for demo purposes.</p>
+      <h1>{compact ? 'Plans that fit every screen' : 'Plans for every kind of viewer'}</h1>
+      <p>
+        {compact
+          ? 'Start with a 7-day free trial. Cancel anytime.'
+          : 'Cancel anytime. No hidden fees. Prices shown in USD for demo purposes.'}
+      </p>
       <div className="pricing-grid">
         {TIERS.map((tier) => (
           <div key={tier.id} className={`pricing-card ${tier.featured ? 'featured' : ''}`}>
@@ -63,7 +67,13 @@ export default function PricingTiers() {
           </div>
         ))}
       </div>
-      <p className="pricing-footnote">All plans include Arabic-first curation, regional Originals, and multi-device sync.</p>
+      {compact ? (
+        <button className="pricing-view-all" onClick={onViewAll}>
+          Compare all plans →
+        </button>
+      ) : (
+        <p className="pricing-footnote">All plans include Arabic-first curation, regional Originals, and multi-device sync.</p>
+      )}
     </div>
   )
 }
