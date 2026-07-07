@@ -2,14 +2,14 @@ const TIERS = [
   {
     id: 'essential',
     name: 'Essential',
-    price: 4.99,
+    price: 19,
     desc: 'Great for getting started.',
     features: ['HD (1080p) streaming', '2 devices at once', 'Arabic & English subtitles', 'Mobile & web access'],
   },
   {
     id: 'premium',
     name: 'Premium',
-    price: 9.99,
+    price: 39,
     desc: 'Our most popular plan.',
     featured: true,
     features: [
@@ -23,7 +23,7 @@ const TIERS = [
   {
     id: 'elite',
     name: 'Elite',
-    price: 14.99,
+    price: 59,
     desc: 'The full AWWAL experience.',
     features: [
       '4K + Dolby Atmos',
@@ -44,7 +44,7 @@ export default function PricingTiers({ compact = false, onViewAll }) {
       <p>
         {compact
           ? 'Start with a 7-day free trial. Cancel anytime.'
-          : 'Cancel anytime. No hidden fees. Prices shown in USD for demo purposes.'}
+          : 'Cancel anytime. No hidden fees. Prices shown in AED for demo purposes.'}
       </p>
       <div className="pricing-grid">
         {TIERS.map((tier) => (
@@ -52,7 +52,7 @@ export default function PricingTiers({ compact = false, onViewAll }) {
             {tier.featured && <span className="pricing-badge">Most Popular</span>}
             <div className="pricing-tier-name">{tier.name}</div>
             <div className="pricing-price">
-              ${tier.price}
+              AED {tier.price}
               <span> /mo</span>
             </div>
             <p className="pricing-desc">{tier.desc}</p>
