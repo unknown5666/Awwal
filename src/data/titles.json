@@ -1,0 +1,332 @@
+{
+  "titles": [
+    {
+      "id": "silk-road-rising",
+      "name": "The Silk Road Rising",
+      "type": "series",
+      "tags": ["originals", "trending"],
+      "gradient": "linear-gradient(135deg, #00d9ff 0%, #0a0e27 60%, #ffd700 120%)",
+      "rating": 4.8,
+      "year": 2026,
+      "genre": "Historical Drama",
+      "language": "Arabic (subtitled)",
+      "cast": ["Layla Haddad", "Omar Khalidi", "Reza Sanjari", "Nadia Farouk"],
+      "tagline": "One caravan. A thousand fortunes. The road that built empires.",
+      "description": "A sprawling saga following three merchant families as they navigate power, betrayal, and love along the ancient trade routes connecting East and West. Season one traces their rise from desert outposts to imperial courts.",
+      "seasons": [
+        {
+          "season": 1,
+          "episodes": [
+            { "title": "The First Caravan", "duration": "52m", "airDate": "2026-01-09" },
+            { "title": "Salt and Silver", "duration": "48m", "airDate": "2026-01-16" },
+            { "title": "The Governor's Price", "duration": "55m", "airDate": "2026-01-23" },
+            { "title": "Sandstorm", "duration": "49m", "airDate": "2026-01-30" },
+            { "title": "The Silk Road Rising", "duration": "58m", "airDate": "2026-02-06" }
+          ]
+        },
+        {
+          "season": 2,
+          "episodes": [
+            { "title": "Empires Collide", "duration": "54m", "airDate": "2026-05-01" },
+            { "title": "The Broken Seal", "duration": "51m", "airDate": "2026-05-08" },
+            { "title": "Court of Mirrors", "duration": "57m", "airDate": "2026-05-15" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desert-kings",
+      "name": "Desert Kings",
+      "type": "series",
+      "tags": ["originals", "trending"],
+      "gradient": "linear-gradient(135deg, #ffd700 0%, #b8860b 45%, #0a0e27 100%)",
+      "rating": 4.6,
+      "year": 2025,
+      "genre": "Action / Drama",
+      "language": "Arabic (subtitled)",
+      "cast": ["Yousef Amiri", "Dana Qureshi", "Malik Sultan"],
+      "tagline": "Three brothers. One throne. A kingdom built on sand and secrets.",
+      "description": "When the ruling sheikh dies without a clear heir, his three sons wage a quiet war for the crown — through business empires, backroom deals, and desert races that decide more than pride.",
+      "seasons": [
+        {
+          "season": 1,
+          "episodes": [
+            { "title": "The Sheikh's Will", "duration": "50m", "airDate": "2025-11-04" },
+            { "title": "Blood and Oil", "duration": "53m", "airDate": "2025-11-11" },
+            { "title": "The Race", "duration": "47m", "airDate": "2025-11-18" },
+            { "title": "Crowned in Shadow", "duration": "56m", "airDate": "2025-11-25" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "midnight-riyadh",
+      "name": "Midnight in Riyadh",
+      "type": "film",
+      "tags": ["originals", "trending"],
+      "gradient": "linear-gradient(135deg, #0a0e27 0%, #1a1f3d 40%, #00d9ff 100%)",
+      "rating": 4.7,
+      "year": 2026,
+      "duration": "1h 58m",
+      "genre": "Neo-Noir Thriller",
+      "language": "Arabic (subtitled)",
+      "cast": ["Fahad Nasser", "Rima Al-Otaibi", "Karim Bassil"],
+      "tagline": "In a city that never sleeps, some secrets stay buried until midnight.",
+      "description": "A detective's routine investigation into a missing financier unravels a web of corruption reaching the highest towers of the new capital. A stylish, slow-burn thriller for the streaming-era noir fan."
+    },
+    {
+      "id": "sands-of-time",
+      "name": "Sands of Time",
+      "type": "film",
+      "tags": ["originals"],
+      "gradient": "linear-gradient(135deg, #ffd700 0%, #00d9ff 50%, #0a0e27 100%)",
+      "rating": 4.4,
+      "year": 2025,
+      "duration": "2h 05m",
+      "genre": "Epic Adventure",
+      "language": "Arabic (subtitled)",
+      "cast": ["Huda Mansour", "Tariq Farsi"],
+      "tagline": "An expedition to find a lost city becomes a race against the desert itself.",
+      "description": "An archaeologist and a reluctant guide chase a map to a city swallowed by sand generations ago, only to find the past is far from buried."
+    },
+    {
+      "id": "falcons-throne",
+      "name": "Falcon's Throne",
+      "type": "series",
+      "tags": ["originals"],
+      "gradient": "linear-gradient(135deg, #0a0e27 0%, #ffd700 55%, #00d9ff 100%)",
+      "rating": 4.5,
+      "year": 2026,
+      "genre": "Period Drama",
+      "language": "Arabic (subtitled)",
+      "cast": ["Aisha Rahal", "Bilal Hamdan"],
+      "tagline": "Before the empires, there was one falconer who saw it all.",
+      "description": "A court falconer becomes the unlikely confidant of a young ruler, navigating the intrigue of a palace built on shifting alliances.",
+      "seasons": [
+        {
+          "season": 1,
+          "episodes": [
+            { "title": "The Falconer's Oath", "duration": "45m", "airDate": "2026-03-02" },
+            { "title": "Feathers and Daggers", "duration": "48m", "airDate": "2026-03-09" },
+            { "title": "The Hunt", "duration": "46m", "airDate": "2026-03-16" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neon-casbah",
+      "name": "Neon Casbah",
+      "type": "film",
+      "tags": ["originals"],
+      "gradient": "linear-gradient(135deg, #00d9ff 0%, #ffd700 100%)",
+      "rating": 4.3,
+      "year": 2025,
+      "duration": "1h 42m",
+      "genre": "Music / Drama",
+      "language": "Arabic (subtitled)",
+      "cast": ["Samir Idrissi", "Yasmin Toure"],
+      "tagline": "A DJ, a decaying medina, and one night that changes everything.",
+      "description": "A rising underground DJ returns to her hometown's old quarter and finds a community fighting to keep its music alive against redevelopment."
+    },
+    {
+      "id": "echoes-tomorrow",
+      "name": "Echoes of Tomorrow",
+      "type": "film",
+      "tags": ["latest", "trending"],
+      "gradient": "linear-gradient(135deg, #0a0e27 0%, #00d9ff 70%, #ffffff 130%)",
+      "rating": 4.2,
+      "year": 2026,
+      "duration": "1h 49m",
+      "genre": "Sci-Fi",
+      "language": "English",
+      "cast": ["Noor Faris", "Adam Cole", "Priya Shah"],
+      "tagline": "The future already happened. She just has to remember it.",
+      "description": "A quantum researcher starts receiving fragmented memories from her future self, racing to piece them together before a catastrophic decision repeats itself."
+    },
+    {
+      "id": "last-oasis",
+      "name": "The Last Oasis",
+      "type": "film",
+      "tags": ["latest"],
+      "gradient": "linear-gradient(135deg, #ffd700 0%, #0a0e27 70%)",
+      "rating": 4.1,
+      "year": 2026,
+      "duration": "1h 51m",
+      "genre": "Survival Drama",
+      "language": "Arabic (subtitled)",
+      "cast": ["Zainab Kader", "Hassan Idris"],
+      "tagline": "When the water runs out, only trust can carry you across.",
+      "description": "A fractured desert community must unite around their last water source, or lose everything to the encroaching dunes."
+    },
+    {
+      "id": "dubai-dawn",
+      "name": "Dubai Dawn",
+      "type": "series",
+      "tags": ["latest", "trending"],
+      "gradient": "linear-gradient(135deg, #00d9ff 0%, #ffd700 60%, #0a0e27 100%)",
+      "rating": 4.5,
+      "year": 2026,
+      "genre": "Drama",
+      "language": "English / Arabic",
+      "cast": ["Leila Nasrallah", "Marcus Webb", "Farah Zaman"],
+      "tagline": "Every sunrise in this city is somebody's second chance.",
+      "description": "Four strangers arrive in Dubai chasing reinvention, their lives colliding across the trading floors and rooftop lounges of a city built overnight.",
+      "seasons": [
+        {
+          "season": 1,
+          "episodes": [
+            { "title": "Arrivals", "duration": "44m", "airDate": "2026-06-01" },
+            { "title": "The Pitch", "duration": "46m", "airDate": "2026-06-08" },
+            { "title": "Rooftop Rules", "duration": "45m", "airDate": "2026-06-15" },
+            { "title": "Second Chances", "duration": "48m", "airDate": "2026-06-22" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crimson-horizon",
+      "name": "Crimson Horizon",
+      "type": "film",
+      "tags": ["latest", "trending"],
+      "gradient": "linear-gradient(135deg, #0a0e27 0%, #b8003c 55%, #ffd700 100%)",
+      "rating": 4.0,
+      "year": 2026,
+      "duration": "1h 55m",
+      "genre": "Political Thriller",
+      "language": "Arabic (subtitled)",
+      "cast": ["Khalid Rostam", "Mona Idlibi"],
+      "tagline": "The negotiation ends when someone stops talking.",
+      "description": "A veteran diplomat is called back for one last negotiation, only to discover the crisis was engineered to test her loyalty."
+    },
+    {
+      "id": "pearl-divers",
+      "name": "Pearl Divers",
+      "type": "film",
+      "tags": ["latest"],
+      "gradient": "linear-gradient(135deg, #00d9ff 0%, #0a0e27 100%)",
+      "rating": 4.3,
+      "year": 2025,
+      "duration": "1h 38m",
+      "genre": "Coming of Age",
+      "language": "Arabic (subtitled)",
+      "cast": ["Salma Rasheed", "Ibrahim Nour"],
+      "tagline": "Before the oil, there were pearls — and the divers who chased them.",
+      "description": "A period coming-of-age story set among Gulf pearl-diving communities in the early 20th century, following a young diver determined to provide for his family."
+    },
+    {
+      "id": "skyline-mirage",
+      "name": "Skyline Mirage",
+      "type": "film",
+      "tags": ["latest"],
+      "gradient": "linear-gradient(135deg, #ffd700 0%, #00d9ff 50%, #0a0e27 100%)",
+      "rating": 3.9,
+      "year": 2026,
+      "duration": "1h 46m",
+      "genre": "Romance",
+      "language": "English",
+      "cast": ["Jana Kassem", "Ryan Cole"],
+      "tagline": "Two architects. One skyline. A love neither of them planned to build.",
+      "description": "Rival architects competing for the same tower commission find their blueprints — and their lives — increasingly hard to separate."
+    },
+    {
+      "id": "building-giants",
+      "name": "Building Giants: UAE Architecture",
+      "type": "series",
+      "tags": ["documentaries"],
+      "gradient": "linear-gradient(135deg, #0a0e27 0%, #ffd700 100%)",
+      "rating": 4.9,
+      "year": 2025,
+      "genre": "Documentary",
+      "language": "English / Arabic",
+      "cast": ["Narrated by Huda Mansour"],
+      "tagline": "How ambition, engineering, and desert sand built the tallest skylines on Earth.",
+      "description": "An inside look at the architects and engineers behind the Gulf's most audacious buildings, from concept sketch to record-breaking completion.",
+      "seasons": [
+        {
+          "season": 1,
+          "episodes": [
+            { "title": "Reaching the Sky", "duration": "42m", "airDate": "2025-09-03" },
+            { "title": "Foundations of Sand", "duration": "40m", "airDate": "2025-09-10" },
+            { "title": "The Cooling Problem", "duration": "41m", "airDate": "2025-09-17" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arabian-hospitality",
+      "name": "The Art of Arabian Hospitality",
+      "type": "film",
+      "tags": ["documentaries"],
+      "gradient": "linear-gradient(135deg, #ffd700 0%, #0a0e27 60%, #00d9ff 100%)",
+      "rating": 4.7,
+      "year": 2025,
+      "duration": "1h 20m",
+      "genre": "Documentary",
+      "language": "Arabic (subtitled)",
+      "cast": ["Narrated by Omar Khalidi"],
+      "tagline": "A tradition of welcome, passed down through coffee, dates, and doors always open.",
+      "description": "From Bedouin tents to five-star majlises, a look at how hospitality became one of the region's defining exports."
+    },
+    {
+      "id": "spice-routes",
+      "name": "Spice Routes: A Culinary Journey",
+      "type": "series",
+      "tags": ["documentaries"],
+      "gradient": "linear-gradient(135deg, #b8003c 0%, #ffd700 50%, #0a0e27 100%)",
+      "rating": 4.6,
+      "year": 2026,
+      "genre": "Documentary",
+      "language": "English",
+      "cast": ["Hosted by Karim Bassil"],
+      "tagline": "Following the flavors that built empires, one port city at a time.",
+      "description": "A chef-historian traces the ancient spice trade from souk to superyacht, tasting his way through the ports that shaped it.",
+      "seasons": [
+        {
+          "season": 1,
+          "episodes": [
+            { "title": "Cardamom Coast", "duration": "38m", "airDate": "2026-02-14" },
+            { "title": "Saffron Roads", "duration": "39m", "airDate": "2026-02-21" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pearls-of-gulf",
+      "name": "Pearls of the Gulf",
+      "type": "film",
+      "tags": ["documentaries"],
+      "gradient": "linear-gradient(135deg, #00d9ff 0%, #ffffff 30%, #0a0e27 100%)",
+      "rating": 4.4,
+      "year": 2024,
+      "duration": "1h 12m",
+      "genre": "Documentary",
+      "language": "Arabic (subtitled)",
+      "cast": ["Narrated by Rima Al-Otaibi"],
+      "tagline": "The economy that pearls built, and the sea that took it back.",
+      "description": "A historical documentary on the rise and fall of the Gulf pearling industry and its lasting cultural imprint."
+    },
+    {
+      "id": "new-silk-road",
+      "name": "The New Silk Road",
+      "type": "film",
+      "tags": ["documentaries"],
+      "gradient": "linear-gradient(135deg, #ffd700 0%, #00d9ff 40%, #0a0e27 100%)",
+      "rating": 4.5,
+      "year": 2026,
+      "duration": "1h 34m",
+      "genre": "Documentary",
+      "language": "English / Arabic",
+      "cast": ["Narrated by Fahad Nasser"],
+      "tagline": "Ancient routes, modern ambitions — trade is being reinvented again.",
+      "description": "A global look at how ports, rail, and digital infrastructure are redrawing the trade map along the historic Silk Road corridor."
+    }
+  ],
+  "continueWatching": [
+    { "titleId": "silk-road-rising", "progress": 62, "resumeText": "S1:E3 • The Governor's Price" },
+    { "titleId": "dubai-dawn", "progress": 28, "resumeText": "S1:E1 • Arrivals" },
+    { "titleId": "midnight-riyadh", "progress": 81, "resumeText": "1h 34m left" },
+    { "titleId": "desert-kings", "progress": 45, "resumeText": "S1:E2 • Blood and Oil" },
+    { "titleId": "echoes-tomorrow", "progress": 15, "resumeText": "1h 34m left" }
+  ],
+  "heroFeatured": "silk-road-rising"
+}
