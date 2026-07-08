@@ -2,14 +2,14 @@ const TIERS = [
   {
     id: 'essential',
     name: 'Essential',
-    price: 4.99,
+    price: 19,
     desc: 'Great for getting started.',
     features: ['HD (1080p) streaming', '2 devices at once', 'Arabic & English subtitles', 'Mobile & web access'],
   },
   {
     id: 'premium',
     name: 'Premium',
-    price: 9.99,
+    price: 39,
     desc: 'Our most popular plan.',
     featured: true,
     features: [
@@ -23,7 +23,7 @@ const TIERS = [
   {
     id: 'elite',
     name: 'Elite',
-    price: 14.99,
+    price: 59,
     desc: 'The full AWWAL experience.',
     features: [
       '4K + Dolby Atmos',
@@ -36,19 +36,23 @@ const TIERS = [
   },
 ]
 
-export default function PricingTiers() {
+export default function PricingTiers({ compact = false, onViewAll }) {
   return (
-    <div className="pricing-page">
+    <div className={compact ? 'pricing-section' : 'pricing-page'}>
       <div className="pricing-eyebrow">Membership</div>
-      <h1>Plans for every kind of viewer</h1>
-      <p>Cancel anytime. No hidden fees. Prices shown in USD for demo purposes.</p>
+      <h1>{compact ? 'Plans that fit every screen' : 'Plans for every kind of viewer'}</h1>
+      <p>
+        {compact
+          ? 'Start with a 7-day free trial. Cancel anytime.'
+          : 'Cancel anytime. No hidden fees. Prices shown in AED for demo purposes.'}
+      </p>
       <div className="pricing-grid">
         {TIERS.map((tier) => (
           <div key={tier.id} className={`pricing-card ${tier.featured ? 'featured' : ''}`}>
             {tier.featured && <span className="pricing-badge">Most Popular</span>}
             <div className="pricing-tier-name">{tier.name}</div>
             <div className="pricing-price">
-              ${tier.price}
+              AED {tier.price}
               <span> /mo</span>
             </div>
             <p className="pricing-desc">{tier.desc}</p>
@@ -63,7 +67,13 @@ export default function PricingTiers() {
           </div>
         ))}
       </div>
-      <p className="pricing-footnote">All plans include Arabic-first curation, regional Originals, and multi-device sync.</p>
+      {compact ? (
+        <button className="pricing-view-all" onClick={onViewAll}>
+          Compare all plans →
+        </button>
+      ) : (
+        <p className="pricing-footnote">All plans include Arabic-first curation, regional Originals, and multi-device sync.</p>
+      )}
     </div>
   )
 }

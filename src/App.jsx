@@ -5,6 +5,10 @@ import ContentRow from './components/ContentRow.jsx'
 import DetailModal from './components/DetailModal.jsx'
 import Player from './components/Player.jsx'
 import PricingTiers from './components/PricingTiers.jsx'
+import FeatureSection from './components/FeatureSection.jsx'
+import FAQSection from './components/FAQSection.jsx'
+import CTASection from './components/CTASection.jsx'
+import Reveal from './components/Reveal.jsx'
 
 const STRINGS = {
   en: {
@@ -21,6 +25,25 @@ const STRINGS = {
     docs: 'Documentaries',
     lang: 'عربي',
     footer: 'AWWAL — Premium regional streaming. Investor prototype, all content is illustrative.',
+    featuresEyebrow: 'Why AWWAL',
+    featuresTitle: 'Built different, made for the region',
+    features: [
+      { icon: '🎬', title: '4K Ultra HD', desc: 'Every title streams in stunning clarity, wherever you are.' },
+      { icon: '📥', title: 'Offline Downloads', desc: 'Take your favorites anywhere, no connection required.' },
+      { icon: '🌍', title: 'Arabic-First Curation', desc: 'Original storytelling made for the region, subtitled worldwide.' },
+      { icon: '📱', title: 'Watch Everywhere', desc: 'Seamless sync across mobile, web, and TV.' },
+    ],
+    faqEyebrow: 'Support',
+    faqTitle: 'Frequently asked questions',
+    faqs: [
+      { q: 'Can I cancel anytime?', a: 'Yes — there are no contracts. Cancel your membership online in two clicks, anytime.' },
+      { q: 'What can I watch AWWAL on?', a: 'Stream on the web, iOS, Android, and most smart TVs and streaming devices.' },
+      { q: 'Is AWWAL good for kids?', a: 'Yes, the Kids experience gives parents control with PIN-protected profiles.' },
+      { q: 'How many people can watch at once?', a: 'Depends on your plan — from 2 devices on Essential up to unlimited on Elite.' },
+    ],
+    ctaTitle: 'Ready to start watching?',
+    ctaSubtitle: 'Join thousands of viewers streaming Arabic Originals today.',
+    ctaButton: 'Get Started',
   },
   ar: {
     home: 'الرئيسية',
@@ -36,6 +59,25 @@ const STRINGS = {
     docs: 'وثائقي',
     lang: 'EN',
     footer: 'أووال — منصة بث إقليمية متميزة. نموذج أولي للمستثمرين.',
+    featuresEyebrow: 'لماذا أووال',
+    featuresTitle: 'مصممة خصيصاً لهذه المنطقة',
+    features: [
+      { icon: '🎬', title: 'جودة 4K فائقة', desc: 'كل عنوان يُبث بوضوح مذهل، أينما كنت.' },
+      { icon: '📥', title: 'تنزيل بدون اتصال', desc: 'خذ مفضلاتك معك في أي مكان، دون الحاجة لاتصال بالإنترنت.' },
+      { icon: '🌍', title: 'محتوى عربي أولاً', desc: 'قصص أصلية مصممة للمنطقة، مترجمة للعالم.' },
+      { icon: '📱', title: 'شاهد من أي مكان', desc: 'مزامنة سلسة عبر الجوال والويب والتلفاز.' },
+    ],
+    faqEyebrow: 'الدعم',
+    faqTitle: 'الأسئلة الشائعة',
+    faqs: [
+      { q: 'هل يمكنني الإلغاء في أي وقت؟', a: 'نعم — لا توجد عقود. ألغِ عضويتك عبر الإنترنت بنقرتين، في أي وقت.' },
+      { q: 'على ماذا يمكنني مشاهدة أووال؟', a: 'شاهد عبر الويب و iOS و Android ومعظم أجهزة التلفاز الذكية وأجهزة البث.' },
+      { q: 'هل أووال مناسبة للأطفال؟', a: 'نعم، تمنح تجربة الأطفال أولياء الأمور تحكماً عبر ملفات محمية برمز سري.' },
+      { q: 'كم عدد الأشخاص الذين يمكنهم المشاهدة في وقت واحد؟', a: 'يعتمد على خطتك — من جهازين في Essential إلى عدد غير محدود في Elite.' },
+    ],
+    ctaTitle: 'جاهز لبدء المشاهدة؟',
+    ctaSubtitle: 'انضم إلى آلاف المشاهدين الذين يستمتعون بالإنتاج العربي الأصلي اليوم.',
+    ctaButton: 'ابدأ الآن',
   },
 }
 
@@ -143,7 +185,7 @@ export default function App() {
       </nav>
 
       {page === 'home' && (
-        <>
+        <div className="page-transition">
           <Hero title={heroTitle} onPlay={playTitle} onMoreInfo={setSelectedTitle} strings={strings} />
           <div className="rows-section">
             <div className="container" style={{ padding: 0 }}>
@@ -154,14 +196,26 @@ export default function App() {
               <ContentRow heading={strings.docs} items={rows.documentaries} onSelect={setSelectedTitle} />
             </div>
           </div>
+          <FeatureSection strings={strings} />
+          <Reveal as="div">
+            <PricingTiers compact onViewAll={() => setPage('pricing')} />
+          </Reveal>
+          <FAQSection strings={strings} />
+          <CTASection strings={strings} onGetStarted={() => setPage('pricing')} />
           <footer className="app-footer">
             <span>{strings.footer}</span>
             <span>© 2026 AWWAL</span>
           </footer>
-        </>
+        </div>
       )}
 
-      {page === 'pricing' && <PricingTiers />}
+      {page === 'pricing' && (
+        <div className="page-transition">
+          <PricingTiers />
+        </div>
+      )}
+
+      <div className="credit-line">BUILT BY SAAD KHAN</div>
 
       {selectedTitle && (
         <DetailModal
